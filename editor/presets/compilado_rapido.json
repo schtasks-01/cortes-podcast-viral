@@ -1,0 +1,13 @@
+{
+ "_doc": "Compilado 9:16 rápido (estilo do compilado v2 da Mari): karaoke, whip curto, flash só na troca de momento, 'bah' nos hits.",
+ "out_h": 1920,
+ "karaoke": true,
+ "flash_all": false,
+ "whip_frames": 4,
+ "whoosh_d": 0.35,
+ "whoosh_gain": 0.38,
+ "impact_gain": 1.0,
+ "hit_sfx": "sfx/bah.wav",
+ "title_sfx": "whoosh",
+ "title_y": 430
+}

@@ -1,0 +1,7 @@
+{
+ "_doc": "Camada de legenda dos cortes 48-52 (Cassia, 24/11/2026): quebra por sentido, ate 7 palavras, sombra forte. Usar POR CIMA do estilo: \"preset\": [\"estilo_poddelas\", \"legenda_forte\"]. Nao inclui tp/check (esperam o item 23) nem sr (so importa sem src_hi).",
+ "cap_smart": true,
+ "cap_words": 7,
+ "cap_strong": true,
+ "cap_fs": 51
+}

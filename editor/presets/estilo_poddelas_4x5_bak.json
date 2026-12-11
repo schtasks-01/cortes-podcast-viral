@@ -1,0 +1,25 @@
+{
+ "_doc": "Estilo dos cortes do canal oficial (8 vídeos analisados em 23/11/2026): 4:5, legenda branca pequena sem destaque, corte seco, plano médio/fechado alternando a cada ~2 s, sem flash, whoosh ou bah.",
+ "out_h": 1350,
+ "karaoke": false,
+ "ticks": [],
+ "flash_all": false,
+ "flash_d": 0,
+ "punch": 0,
+ "drift": 0.015,
+ "zoom_alt": {
+  "min": 1.5,
+  "max": 3.0,
+  "levels": [
+   0.8,
+   1.15
+  ]
+ },
+ "cap_soft": true,
+ "cap_fs": 48,
+ "cap_y": 1010,
+ "cap_words": 6,
+ "cap_chars": 32,
+ "cap_font": "Segoe UI",
+ "pan_snap": 300
+}
